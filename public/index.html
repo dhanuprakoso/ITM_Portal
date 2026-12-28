@@ -36,7 +36,7 @@
       margin: 0;
       font-family: var(--font-main);
       color: var(--text);
-      background-color: var(--bg-base);
+      background-color: transparent;
       min-height: 100vh;
       line-height: 1.5;
       overflow-x: hidden;
@@ -47,13 +47,18 @@
       content: "";
       position: fixed;
       inset: 0;
-      z-index: -1;
+      z-index: 0;
       pointer-events: none;
       background:
         radial-gradient(820px circle at 14% 12%, rgba(56, 189, 248, 0.16), transparent 58%),
         radial-gradient(640px circle at 86% 78%, rgba(14, 165, 233, 0.12), transparent 58%),
-        linear-gradient(180deg, rgba(4, 18, 38, 0.52) 0%, rgba(4, 19, 38, 0.76) 55%, rgba(3, 14, 30, 0.92) 100%),
+        linear-gradient(180deg, rgba(4, 18, 38, 0.36) 0%, rgba(4, 19, 38, 0.58) 55%, rgba(3, 14, 30, 0.78) 100%),
         url("/latar_sampul.jpg") center center / cover no-repeat;
+    }
+
+    main, footer {
+      position: relative;
+      z-index: 1;
     }
 
     .container { max-width: 1180px; margin: 0 auto; padding: 0 18px; }
